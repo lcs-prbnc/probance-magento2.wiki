@@ -4,4 +4,4 @@ Bienvenue sur le wiki du module de **Marketing Automation de Probance** pour **M
 
 **La version 1.5.0.0** apporte une nette amélioration des performances d'export à la fois en temps et en occupation mémoire.
 
-La documentation est disponible [ici](https://github.com/user-attachments/files/15826578/Documentation.module_v1500.pdf)
+La documentation est disponible [ici](https://github.com/user-attachments/files/15835697/Documentation.module.pdf)
