@@ -6,4 +6,4 @@ La version 1.5.0 apporte une nette amélioration des performances d'export à la
 
 La version **1.6.0** met en place un système de pagination afin de palier aux cas de figure de marchands disposant de gros volumes de données, notamment pour les imports initiaux.
 
-La documentation est disponible [ici](https://github.com/user-attachments/files/15835843/Documentation.module.pdf)
+La documentation est disponible  [ici](https://github.com/user-attachments/files/20867215/Documentation.module.pdf)
