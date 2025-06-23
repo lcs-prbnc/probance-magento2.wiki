@@ -2,6 +2,6 @@
 
 Bienvenue sur le wiki du module de **Marketing Automation de Probance** pour **Magento 2**.
 
-**La version 1.5.0.0** apporte une nette amélioration des performances d'export à la fois en temps et en occupation mémoire.
+**La version 1.6.0** apporte une nette amélioration des performances d'export à la fois en temps et en occupation mémoire.
 
 La documentation est disponible [ici](https://github.com/user-attachments/files/15835843/Documentation.module.pdf)
